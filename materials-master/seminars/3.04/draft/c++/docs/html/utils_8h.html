@@ -1,0 +1,551 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Utils Library: Файл utils.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Utils Library
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл utils.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Заголовочный файл с вспомогательными функциями для вывода и ввода данных в консоль.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;string&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;ctype.h&gt;</code><br />
+<code>#include &lt;iomanip&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для utils.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="utils_8h__incl.png" border="0" usemap="#autils_8h" alt=""/></div>
+<map name="autils_8h" id="autils_8h">
+<area shape="rect" title="Заголовочный файл с вспомогательными функциями для вывода и ввода данных в консоль." alt="" coords="197,5,259,31"/>
+<area shape="rect" title=" " alt="" coords="5,79,64,104"/>
+<area shape="poly" title=" " alt="" coords="198,33,78,77,76,72,196,28"/>
+<area shape="rect" title=" " alt="" coords="88,79,168,104"/>
+<area shape="poly" title=" " alt="" coords="213,33,157,73,154,68,210,29"/>
+<area shape="rect" title=" " alt="" coords="193,79,263,104"/>
+<area shape="poly" title=" " alt="" coords="231,31,231,65,225,65,225,31"/>
+<area shape="rect" title=" " alt="" coords="288,79,363,104"/>
+<area shape="poly" title=" " alt="" coords="245,29,300,68,297,72,242,33"/>
+<area shape="rect" title=" " alt="" coords="387,79,445,104"/>
+<area shape="poly" title=" " alt="" coords="259,28,375,72,373,77,257,33"/>
+</map>
+</div>
+</div>
+<p><a href="utils_8h_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ad76604048883d1431249833817b0786a" id="r_ad76604048883d1431249833817b0786a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="utils_8h.html#ad76604048883d1431249833817b0786a">printTitle</a> (int module, int seminar, int task, int lineLength=80)</td></tr>
+<tr class="memdesc:ad76604048883d1431249833817b0786a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выводит заголовок семинара в виде рамки из звёздочек.  <br /></td></tr>
+<tr class="separator:ad76604048883d1431249833817b0786a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf2aaa3ec61572681520716f9b6acf58" id="r_abf2aaa3ec61572681520716f9b6acf58"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="utils_8h.html#abf2aaa3ec61572681520716f9b6acf58">printAnswer</a> (std::string firstString, int number, int stringWidth=0, int numberWidth=0, bool isNumberFill=false, char fillChar=' ')</td></tr>
+<tr class="memdesc:abf2aaa3ec61572681520716f9b6acf58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выводит строку и целое число в форматированном виде.  <br /></td></tr>
+<tr class="separator:abf2aaa3ec61572681520716f9b6acf58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2a09b2e86e1b94d6b6c0014e5a8a76e" id="r_ac2a09b2e86e1b94d6b6c0014e5a8a76e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="utils_8h.html#ac2a09b2e86e1b94d6b6c0014e5a8a76e">printAnswer</a> (std::string firstString, std::string secondString, int firstStringWidth=0, int secondStringWidth=0)</td></tr>
+<tr class="memdesc:ac2a09b2e86e1b94d6b6c0014e5a8a76e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выводит две строки в форматированном виде.  <br /></td></tr>
+<tr class="separator:ac2a09b2e86e1b94d6b6c0014e5a8a76e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72e39210d62bd56355d9999cb2bfaafb" id="r_a72e39210d62bd56355d9999cb2bfaafb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="utils_8h.html#a72e39210d62bd56355d9999cb2bfaafb">printAnswer</a> (std::string firstString, int firstStringWidth=0)</td></tr>
+<tr class="memdesc:a72e39210d62bd56355d9999cb2bfaafb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выводит одну строку с возможностью форматирования ширины.  <br /></td></tr>
+<tr class="separator:a72e39210d62bd56355d9999cb2bfaafb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a515bac087caa60ada60a3375499c6041" id="r_a515bac087caa60ada60a3375499c6041"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="utils_8h.html#a515bac087caa60ada60a3375499c6041">inputVar</a> (std::string title, int *inputNumber, int titleWidth=0)</td></tr>
+<tr class="memdesc:a515bac087caa60ada60a3375499c6041"><td class="mdescLeft">&#160;</td><td class="mdescRight">Безопасный ввод целого числа от пользователя.  <br /></td></tr>
+<tr class="separator:a515bac087caa60ada60a3375499c6041"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6b2e597a88ee1135b3777e0278ac6e0" id="r_ac6b2e597a88ee1135b3777e0278ac6e0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="utils_8h.html#ac6b2e597a88ee1135b3777e0278ac6e0">inputVar</a> (std::string title, std::string *inputString, int titleWidth=0)</td></tr>
+<tr class="memdesc:ac6b2e597a88ee1135b3777e0278ac6e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ввод строки от пользователя (с пробелами).  <br /></td></tr>
+<tr class="separator:ac6b2e597a88ee1135b3777e0278ac6e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Заголовочный файл с вспомогательными функциями для вывода и ввода данных в консоль. </p>
+<dl class="section author"><dt>Автор</dt><dd>Зунин Владимир Викторович </dd></dl>
+<dl class="section version"><dt>Версия</dt><dd>1.0 </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>2026-02-06 </dd></dl>
+<dl class="section copyright"><dt>Авторство</dt><dd>MIT License</dd></dl>
+<p>Данный файл содержит набор функций для форматированного вывода заголовков, результатов, а также для безопасного ввода данных от пользователя. Функции используют средства библиотеки iostream и manipulators для управления форматом вывода. Предназначены для использования в учебных задачах.</p>
+<h1><a class="anchor" id="usage"></a>
+Пример использования</h1>
+<div class="fragment"><div class="line"><a class="code hl_function" href="utils_8h.html#ad76604048883d1431249833817b0786a">printTitle</a>(3, 4, 1, 80);</div>
+<div class="line"><a class="code hl_function" href="utils_8h.html#abf2aaa3ec61572681520716f9b6acf58">printAnswer</a>(<span class="stringliteral">&quot;Результат&quot;</span>, 42, 15, 5, <span class="keyword">true</span>, <span class="charliteral">&#39;0&#39;</span>);</div>
+<div class="line"><span class="keywordtype">int</span> number;</div>
+<div class="line"><a class="code hl_function" href="utils_8h.html#a515bac087caa60ada60a3375499c6041">inputVar</a>(<span class="stringliteral">&quot;Введите число&quot;</span>, &amp;number, 20);</div>
+<div class="ttc" id="autils_8h_html_a515bac087caa60ada60a3375499c6041"><div class="ttname"><a href="utils_8h.html#a515bac087caa60ada60a3375499c6041">inputVar</a></div><div class="ttdeci">void inputVar(std::string title, int *inputNumber, int titleWidth=0)</div><div class="ttdoc">Безопасный ввод целого числа от пользователя.</div><div class="ttdef"><b>Definition</b> utils.h:182</div></div>
+<div class="ttc" id="autils_8h_html_abf2aaa3ec61572681520716f9b6acf58"><div class="ttname"><a href="utils_8h.html#abf2aaa3ec61572681520716f9b6acf58">printAnswer</a></div><div class="ttdeci">void printAnswer(std::string firstString, int number, int stringWidth=0, int numberWidth=0, bool isNumberFill=false, char fillChar=' ')</div><div class="ttdoc">Выводит строку и целое число в форматированном виде.</div><div class="ttdef"><b>Definition</b> utils.h:96</div></div>
+<div class="ttc" id="autils_8h_html_ad76604048883d1431249833817b0786a"><div class="ttname"><a href="utils_8h.html#ad76604048883d1431249833817b0786a">printTitle</a></div><div class="ttdeci">void printTitle(int module, int seminar, int task, int lineLength=80)</div><div class="ttdoc">Выводит заголовок семинара в виде рамки из звёздочек.</div><div class="ttdef"><b>Definition</b> utils.h:59</div></div>
+</div><!-- fragment --><h1><a class="anchor" id="dependencies"></a>
+Зависимости</h1>
+<ul>
+<li>&lt;string&gt;</li>
+<li>&lt;iostream&gt;</li>
+<li>&lt;ctype.h&gt;</li>
+<li>&lt;iomanip&gt;</li>
+<li>&lt;limits&gt; </li>
+</ul>
+</div><h2 class="groupheader">Функции</h2>
+<a id="a515bac087caa60ada60a3375499c6041" name="a515bac087caa60ada60a3375499c6041"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a515bac087caa60ada60a3375499c6041">&#9670;&#160;</a></span>inputVar() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void inputVar </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>title</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>inputNumber</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>titleWidth</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Безопасный ввод целого числа от пользователя. </p>
+<p>Эта функция выводит приглашение <code>title</code>, затем ожидает ввод числа. При некорректном вводе (не число) — выводит "Try again." и повторяет ввод. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">title</td><td>Приглашение для ввода. </td></tr>
+    <tr><td class="paramname">inputNumber</td><td>Указатель на переменную, куда будет записано число. </td></tr>
+    <tr><td class="paramname">titleWidth</td><td>Ширина поля для приглашения (форматирование). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>void Ничего не возвращает. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">Нет</td><td>исключений. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Предусловие</dt><dd>Перед вызовом функции поток ввода должен быть доступен. </dd></dl>
+<dl class="section post"><dt>Постусловие</dt><dd>Переменная по указателю будет содержать введённое число. </dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>После успешного ввода очищает буфер ввода до конца строки. </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Предполагается, что <code>inputNumber</code> — валидный указатель. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="utils_8h.html#ac6b2e597a88ee1135b3777e0278ac6e0" title="Ввод строки от пользователя (с пробелами).">inputVar(std::string, std::string*, int)</a> </dd></dl>
+<dl class="section since"><dt>Начиная с</dt><dd>v1.0 </dd></dl>
+<dl class="section author"><dt>Автор</dt><dd>Зунин Владимир Викторович </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>2026-02-06 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000005">Ошибка:</a></b></dt><dd>Нет известных ошибок. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000005">Необходимо сделать:</a></b></dt><dd>Добавить поддержку ввода с ограничением по диапазону. </dd></dl>
+
+</div>
+</div>
+<a id="ac6b2e597a88ee1135b3777e0278ac6e0" name="ac6b2e597a88ee1135b3777e0278ac6e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6b2e597a88ee1135b3777e0278ac6e0">&#9670;&#160;</a></span>inputVar() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void inputVar </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>title</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string *&#160;</td>
+          <td class="paramname"><em>inputString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>titleWidth</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ввод строки от пользователя (с пробелами). </p>
+<p>Эта функция выводит приглашение <code>title</code>, затем считывает строку целиком (включая пробелы) с помощью <code>getline</code>. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">title</td><td>Приглашение для ввода. </td></tr>
+    <tr><td class="paramname">inputString</td><td>Указатель на строку, куда будет записан результат. </td></tr>
+    <tr><td class="paramname">titleWidth</td><td>Ширина поля для приглашения (форматирование). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>void Ничего не возвращает. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">Нет</td><td>исключений. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Предусловие</dt><dd>Перед вызовом функции поток ввода должен быть доступен. </dd></dl>
+<dl class="section post"><dt>Постусловие</dt><dd>Строка по указателю будет содержать введённый текст. </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Предполагается, что <code>inputString</code> — валидный указатель. </dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Использует глобальный объект <code>cin</code>, состояние которого может быть изменено ранее. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="utils_8h.html#a515bac087caa60ada60a3375499c6041" title="Безопасный ввод целого числа от пользователя.">inputVar(std::string, int*, int)</a> </dd></dl>
+<dl class="section since"><dt>Начиная с</dt><dd>v1.0 </dd></dl>
+<dl class="section author"><dt>Автор</dt><dd>Зунин Владимир Викторович </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>2026-02-06 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000006">Ошибка:</a></b></dt><dd>Нет известных ошибок. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000006">Необходимо сделать:</a></b></dt><dd>Добавить поддержку ограничения длины вводимой строки. </dd></dl>
+
+</div>
+</div>
+<a id="a72e39210d62bd56355d9999cb2bfaafb" name="a72e39210d62bd56355d9999cb2bfaafb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72e39210d62bd56355d9999cb2bfaafb">&#9670;&#160;</a></span>printAnswer() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void printAnswer </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>firstString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>firstStringWidth</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Выводит одну строку с возможностью форматирования ширины. </p>
+<p>Эта функция выводит строку <code>firstString</code>, например, как заголовок результата. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">firstString</td><td>Строка для вывода. </td></tr>
+    <tr><td class="paramname">firstStringWidth</td><td>Ширина поля (по умолчанию 0 — без форматирования). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>void Ничего не возвращает. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">Нет</td><td>исключений. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Предусловие</dt><dd>Перед вызовом функции поток вывода должен быть доступен. </dd></dl>
+<dl class="section post"><dt>Постусловие</dt><dd>Строка будет выведена в консоль. </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Убедитесь, что поток вывода не был закрыт. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="utils_8h.html#ad76604048883d1431249833817b0786a" title="Выводит заголовок семинара в виде рамки из звёздочек.">printTitle()</a> </dd></dl>
+<dl class="section since"><dt>Начиная с</dt><dd>v1.0 </dd></dl>
+<dl class="section author"><dt>Автор</dt><dd>Зунин Владимир Викторович </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>2026-02-06 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000004">Ошибка:</a></b></dt><dd>Нет известных ошибок. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000004">Необходимо сделать:</a></b></dt><dd>Добавить поддержку автоматического переноса строк. </dd></dl>
+
+</div>
+</div>
+<a id="abf2aaa3ec61572681520716f9b6acf58" name="abf2aaa3ec61572681520716f9b6acf58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf2aaa3ec61572681520716f9b6acf58">&#9670;&#160;</a></span>printAnswer() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void printAnswer </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>firstString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>number</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>stringWidth</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>numberWidth</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>isNumberFill</em> = <code>false</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char&#160;</td>
+          <td class="paramname"><em>fillChar</em> = <code>'&#160;'</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Выводит строку и целое число в форматированном виде. </p>
+<p>Эта функция выводит строку <code>firstString</code>, после неё двоеточие и значение <code>number</code>. Позволяет настроить ширину полей и символ-заполнитель для числа. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">firstString</td><td>Первая строка (лево-выровненная). </td></tr>
+    <tr><td class="paramname">number</td><td>Выводимое целое число. </td></tr>
+    <tr><td class="paramname">stringWidth</td><td>Ширина поля для первой строки (по умолчанию 0 — без форматирования). </td></tr>
+    <tr><td class="paramname">numberWidth</td><td>Ширина поля для числа (по умолчанию 0 — без форматирования). </td></tr>
+    <tr><td class="paramname">isNumberFill</td><td>Если true, применяет символ-заполнитель к числу. </td></tr>
+    <tr><td class="paramname">fillChar</td><td>Символ-заполнитель для числа (по умолчанию пробел). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>void Ничего не возвращает. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">Нет</td><td>исключений. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Предусловие</dt><dd>Перед вызовом функции поток вывода должен быть доступен. </dd></dl>
+<dl class="section post"><dt>Постусловие</dt><dd>Результат будет выведен в консоль. </dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>При <code>isNumberFill == false</code> используется пробел как fillChar вне зависимости от переданного. </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Убедитесь, что поток вывода не был закрыт. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="utils_8h.html#ad76604048883d1431249833817b0786a" title="Выводит заголовок семинара в виде рамки из звёздочек.">printTitle()</a>, <a class="el" href="utils_8h.html#ac2a09b2e86e1b94d6b6c0014e5a8a76e" title="Выводит две строки в форматированном виде.">printAnswer(std::string, std::string, int, int)</a> </dd></dl>
+<dl class="section since"><dt>Начиная с</dt><dd>v1.0 </dd></dl>
+<dl class="section author"><dt>Автор</dt><dd>Зунин Владимир Викторович </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>2026-02-06 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000002">Ошибка:</a></b></dt><dd>Нет известных ошибок. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000002">Необходимо сделать:</a></b></dt><dd>Добавить поддержку вывода с плавающей точкой. </dd></dl>
+
+</div>
+</div>
+<a id="ac2a09b2e86e1b94d6b6c0014e5a8a76e" name="ac2a09b2e86e1b94d6b6c0014e5a8a76e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2a09b2e86e1b94d6b6c0014e5a8a76e">&#9670;&#160;</a></span>printAnswer() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void printAnswer </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>firstString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>secondString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>firstStringWidth</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>secondStringWidth</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Выводит две строки в форматированном виде. </p>
+<p>Эта функция выводит <code>firstString</code>, двоеточие и <code>secondString</code>. Позволяет задать ширину полей для обеих строк. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">firstString</td><td>Первая строка (лево-выровненная). </td></tr>
+    <tr><td class="paramname">secondString</td><td>Вторая строка (право-выровненная). </td></tr>
+    <tr><td class="paramname">firstStringWidth</td><td>Ширина поля для первой строки. </td></tr>
+    <tr><td class="paramname">secondStringWidth</td><td>Ширина поля для второй строки. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>void Ничего не возвращает. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">Нет</td><td>исключений. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Предусловие</dt><dd>Перед вызовом функции поток вывода должен быть доступен. </dd></dl>
+<dl class="section post"><dt>Постусловие</dt><dd>Результат будет выведен в консоль. </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Убедитесь, что поток вывода не был закрыт. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="utils_8h.html#ad76604048883d1431249833817b0786a" title="Выводит заголовок семинара в виде рамки из звёздочек.">printTitle()</a>, <a class="el" href="utils_8h.html#abf2aaa3ec61572681520716f9b6acf58" title="Выводит строку и целое число в форматированном виде.">printAnswer(std::string, int, int, int, bool, char)</a> </dd></dl>
+<dl class="section since"><dt>Начиная с</dt><dd>v1.0 </dd></dl>
+<dl class="section author"><dt>Автор</dt><dd>Зунин Владимир Викторович </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>2026-02-06 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000003">Ошибка:</a></b></dt><dd>Нет известных ошибок. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000003">Необходимо сделать:</a></b></dt><dd>Добавить поддержку цветного текста. </dd></dl>
+
+</div>
+</div>
+<a id="ad76604048883d1431249833817b0786a" name="ad76604048883d1431249833817b0786a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad76604048883d1431249833817b0786a">&#9670;&#160;</a></span>printTitle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void printTitle </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>module</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>seminar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>task</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>lineLength</em> = <code>80</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Выводит заголовок семинара в виде рамки из звёздочек. </p>
+<p>Эта функция формирует и выводит на экран заголовок в формате с рамкой из звёздочек. Она используется для визуального разделения различных задач в консоли. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">module</td><td>Номер модуля (целое число). </td></tr>
+    <tr><td class="paramname">seminar</td><td>Номер семинара (целое число). </td></tr>
+    <tr><td class="paramname">task</td><td>Номер задачи (целое число). </td></tr>
+    <tr><td class="paramname">lineLength</td><td>Длина линии заголовка (по умолчанию 80 символов). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>void Ничего не возвращает. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">Нет</td><td>исключений. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Предусловие</dt><dd>Перед вызовом функции поток вывода должен быть доступен. </dd></dl>
+<dl class="section post"><dt>Постусловие</dt><dd>Заголовок будет выведен в консоль. </dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Если lineLength слишком мал (меньше длины текста), поведение может быть некорректным. </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Убедитесь, что поток вывода не был закрыт. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="utils_8h.html#abf2aaa3ec61572681520716f9b6acf58" title="Выводит строку и целое число в форматированном виде.">printAnswer()</a>, <a class="el" href="utils_8h.html#a515bac087caa60ada60a3375499c6041" title="Безопасный ввод целого числа от пользователя.">inputVar()</a> </dd></dl>
+<dl class="section since"><dt>Начиная с</dt><dd>v1.0 </dd></dl>
+<dl class="section author"><dt>Автор</dt><dd>Зунин Владимир Викторович </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>2026-02-06 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000001">Ошибка:</a></b></dt><dd>Нет известных ошибок. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000001">Необходимо сделать:</a></b></dt><dd>Добавить поддержку цветного вывода. </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

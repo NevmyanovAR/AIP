@@ -1,0 +1,121 @@
+# AiP_CAD
+
+В данном репозиториий представлены решения для задач, разбираемых на семинарах ИВТ курса "Алгоритмизация и программирование" 2025/2026 для модулей 3 и 4.
+
+В папке *seminars* содержатся все пройденные семинары в формате "**модуль**.**№семинара**". Каждая папка с семинаром содержит эталонное решение разобранных на семинарах задач на чистом C/C++, а также эти же задачи, разработнные для работы на Arduino (Arduino Nano) при необходдимости. Структура папок и файлов представлена ниже:
+- materials
+  - seminars
+    - 3.02
+      - reference
+        - arduino
+          - task_3.01.01
+            - diagram.json
+            - sketch.ino
+          - ...
+        - c++
+          - task_3.01.01.cpp
+          - task 3.01.02.cpp
+          - ...
+      - draft
+        - arduino
+          - task_3.01.01
+            - diagram.json
+            - sketch.ino
+          - ...
+        - c++
+          - task_3.01.01.cpp
+          - task 3.01.02.cpp
+          - ...
+    - 3.03
+      - reference
+        - arduino
+          - task_3.03.01
+            - diagram.json
+            - sketch.ino
+          - ...
+        - c++
+          - task_3.03.01
+            - .gitignore
+            - 00.clear.sh
+            - 01.build.sh
+            - 02.run.sh
+            - CMakeLists.txt
+            - main.cpp
+          - task 3.03.02
+          - ...
+      - draft
+        - arduino
+          - task_3.03.01
+            - diagram.json
+            - sketch.ino
+        - c++
+          - task_3.03.01
+            - .gitignore
+            - 00.clear.sh
+            - 01.build.sh
+            - 02.run.sh
+            - CMakeLists.txt
+            - main.cpp
+          - task 3.03.02
+          - ...
+    - ...
+    - 3.06
+      - reference
+        - arduino
+          - task_3.06.01
+            - diagram.json
+            - sketch.ino
+          - ...
+        - c++
+          - lib
+            - ioutils
+              - ioutils.h
+              - ioutils.cpp
+              - CMakeLists.txt
+            - CMakeLists.txt
+          - src
+            - task_3.06.01
+              - CMakeLists.txt
+              - main.cpp
+            - task_3.06.02
+              - CMakeLists.txt
+              - main.cpp
+            - ...
+            - CMakeLists.txt
+          - .gitignore
+          - 00.clear.sh
+          - 01.build.sh
+          - 02.run.sh
+          - CMakeLists.txt
+      - draft
+        - arduino
+          - task_3.06.01
+            - diagram.json
+            - sketch.ino
+        - c++
+          - lib
+            - ioutils
+              - ioutils.h
+              - ioutils.cpp
+              - CMakeLists.txt
+            - CMakeLists.txt
+          - src
+            - task_3.06.01
+              - CMakeLists.txt
+              - main.cpp
+            - task_3.06.02
+              - CMakeLists.txt
+              - main.cpp
+            - ...
+            - CMakeLists.txt
+          - .gitignore
+          - 00.clear.sh
+          - 01.build.sh
+          - 02.run.sh
+          - CMakeLists.txt
+
+Папка ***draft*** содержит закотовки кода, используемые при решении заданий на семинарах.
+
+Задания, решенные студентами на семинарах, выкладываются преподавателем, ведущем семинар по желанию.
+
+Для каждого семинара обязательно существует папка ***reference***, содержащая эталонные решения задача, разобранных на семинаре. Папки ***extra*** и ***board*** содержат дополнительные материалы и решения у доски соответственно, и могут не существовать.

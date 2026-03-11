@@ -1,0 +1,19 @@
+<map id="lib/ioutils/lists/stack.hpp" name="lib/ioutils/lists/stack.hpp">
+<area shape="rect" id="Node000001" title="Реализация стека (LIFO) на основе одно&#45; или двунаправленного списка." alt="" coords="61,5,241,31"/>
+<area shape="rect" id="Node000002" href="$node_8hpp.html" title="Определение узлов одно&#45; и двунаправленных списков для хранения целых чисел." alt="" coords="5,79,88,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,33,77,73,74,68,132,28"/>
+<area shape="rect" id="Node000003" href="$format_8hpp.html" title="Утилиты форматированного ввода и вывода для консоли." alt="" coords="163,152,301,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,30,221,139,216,141,155,32"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="92,225,172,251"/>
+<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="152,31,137,211,132,211,147,31"/>
+<area shape="rect" id="Node000007" href="$utils_8hpp.html" title="Вспомогательные функции и стандартные форматы для ввода/вывода." alt="" coords="213,79,336,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="172,28,244,69,241,74,169,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="281,225,356,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="248,175,296,214,292,219,244,179"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="217,180,161,219,158,215,214,175"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="199,225,257,251"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="234,178,232,212,227,212,229,178"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="270,106,248,142,244,139,265,103"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="326,152,402,177"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="291,102,340,141,337,145,287,106"/>
+</map>

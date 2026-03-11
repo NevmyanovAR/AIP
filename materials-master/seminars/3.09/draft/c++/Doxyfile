@@ -1,0 +1,29 @@
+# Doxyfile для генерации HTML-документации библиотеки ioutils
+# Запуск: doxygen Doxyfile (из директории references/c++)
+
+PROJECT_NAME           = "ioutils"
+PROJECT_BRIEF          = "Библиотека ввода-вывода: стек, очередь, типы данных"
+PROJECT_NUMBER         = "1.0"
+OUTPUT_DIRECTORY       = docs
+INPUT                 = lib
+RECURSIVE              = YES
+FILE_PATTERNS          = *.hpp *.cpp *.h
+EXTRACT_ALL            = NO
+EXTRACT_STATIC         = YES
+EXTRACT_PRIVATE        = NO
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+GENERATE_XML           = NO
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = NO
+EXPAND_ONLY_PREDEF     = NO
+JAVADOC_AUTOBRIEF     = YES
+QT_AUTOBRIEF          = NO
+OPTIMIZE_OUTPUT_FOR_C  = NO
